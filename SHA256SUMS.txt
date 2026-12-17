@@ -1,2 +1,2 @@
 72c8a2f774a497d7a42a8d56d4ce2048857c86478a701855f5a90ede1725775f  RecordPet-arm64.dmg
-be4b0dc2eeb60e3fcf1998b0fe5eb17727a1e8d26e5be5adaee096dd69c07700  RecordPetSetup.exe
+07f6d52b1718b593644a96cf0764eff31378d9e6e28160eccff502b871ab4afa  RecordPetSetup.exe
